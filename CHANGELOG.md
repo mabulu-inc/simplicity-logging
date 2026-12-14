@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## 1.3.1 (2026-12-14)
+
+Maintenance release. **No runtime behavior changes** — the published code is the same as 1.3.0.
+
+### Changed
+
+- Development tooling updated to current versions, and linting moved from ESLint to oxlint.
+- Release tooling no longer pulls in a version of `basic-ftp` with known vulnerabilities (it was only ever a development dependency and never reached consumers).
+
 ## 1.3.0 (2026-04-09)
 
 TypeScript port of v1.2.x. **No runtime behavior changes** — same side-effect import, same `console` mutation, same `LOG_LEVEL` semantics. Consumers using `import '@smplcty/logging';` need no changes to upgrade.
